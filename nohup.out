@@ -3,3 +3,13 @@
 > vite
 
 sh: vite: command not found
+
+> todo-frontend@1.0.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 503 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help

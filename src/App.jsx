@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 
 // ====== CONFIG: enter the IP/host where the Express backend runs ======
-const BACKEND_IP = process.env.BACKEND_IP; // <-- e.g. "localhost" or "20.10.5.12"
+const BACKEND_IP = import.meta.env.VITE_BACKEND_IP;
 const BACKEND_PORT = 5000;
 // ======================================================================
 
